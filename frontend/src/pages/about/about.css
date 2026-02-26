@@ -1,0 +1,19 @@
+.about-section {
+  min-height: 90vh;
+  padding: 80px 20px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.about-section h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #243b55;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #555;
+}

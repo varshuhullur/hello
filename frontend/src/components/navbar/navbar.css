@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+}
+
+/* Navigation Links */
+.pages ul {
+  display: flex;
+  gap: 40px;
+}
+
+.pages ul li {
+  list-style: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Underline Hover Effect */
+.pages ul li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffcc00;
+  transition: 0.3s ease;
+}
+
+.pages ul li:hover {
+  color: #ffcc00;
+}
+
+.pages ul li:hover::after {
+  width: 100%;
+}
+
+/* Buttons */
+.button {
+  display: flex;
+  gap: 15px;
+}
+
+.button button {
+  padding: 8px 18px;
+  border-radius: 25px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Login Button */
+.button button:first-child {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.button button:first-child:hover {
+  background-color: white;
+  color: #2a5298;
+}
+
+/* Signup Button */
+.button button:last-child {
+  background-color: #ffcc00;
+  color: #1e3c72;
+}
+
+.button button:last-child:hover {
+  background-color: white;
+  transform: translateY(-2px);
+}

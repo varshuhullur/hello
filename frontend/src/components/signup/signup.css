@@ -1,0 +1,113 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+/* Card */
+.signup-box {
+  width: 400px;
+  background-color: #ffffff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.signup-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+.signup-heading {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #11998e;
+}
+
+/* Field Wrapper */
+.signup-field {
+  margin-bottom: 20px;
+}
+
+/* Input */
+.signup-input-field {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.signup-input-field:focus {
+  outline: none;
+  border-color: #11998e;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(17, 153, 142, 0.2);
+}
+
+/* Error */
+.signup-error-msg {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #e74c3c;
+}
+
+/* Success */
+.signup-success-msg {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #27ae60;
+}
+
+/* Button */
+.signup-submit-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: #11998e;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-submit-btn:hover {
+  background: #0f7f73;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.signup-submit-btn:disabled {
+  background: #7dcfc6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .signup-box {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

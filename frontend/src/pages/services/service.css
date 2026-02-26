@@ -1,0 +1,31 @@
+.services-section {
+  min-height: 90vh;
+  padding: 70px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff, #e3f2fd);
+}
+
+.services-section h1 {
+  margin-bottom: 40px;
+  color: #243b55;
+}
+
+.services-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  width: 260px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
